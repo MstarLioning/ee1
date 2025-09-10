@@ -1,5 +1,4 @@
----
-layout: homepage
+layout: jab_homepage
 ---
 
 ## About Me
@@ -46,4 +45,3 @@ I am interested in trustworthy, efficient AI. My current research primarily focu
 {% include_relative _includes/services.md %}
 
 {% include_relative _includes/awards.md %}
-
